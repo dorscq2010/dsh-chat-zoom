@@ -1,7 +1,7 @@
 {
   "name": "@local/dsh-chat-zoom",
-  "version": "1.0.0",
-  "description": "Zoom the DSH conversation transcript with keyboard shortcuts, Ctrl/Cmd + mouse wheel, and trackpad pinch.",
+  "version": "1.1.0",
+  "description": "Smoothly zoom the DSH conversation transcript with keyboard shortcuts, Ctrl/Cmd + mouse wheel, trackpad pinch, and a draggable zoom pill.",
   "license": "MIT",
   "author": "dorscq2010",
   "homepage": "https://github.com/dorscq2010/dsh-chat-zoom#readme",
