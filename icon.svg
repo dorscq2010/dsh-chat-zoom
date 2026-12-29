@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <mask id="lens-cut">
+    <rect width="36" height="36" fill="#ffffff"/>
+    <circle cx="25" cy="24" r="6.6" fill="#000000"/>
+  </mask>
+  <g mask="url(#lens-cut)">
+    <path d="M8.5 5.5h16a4 4 0 0 1 4 4v9a4 4 0 0 1-4 4h-8.2L9.8 27v-4.5H8.5a4 4 0 0 1-4-4v-9a4 4 0 0 1 4-4Z" fill="#eef4ff" stroke="#4b7be5" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M9.5 11.5h15M9.5 15.5h11M9.5 19.5h12" stroke="#6f96ea" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <circle cx="25" cy="24" r="5.8" stroke="#2f6fdb" stroke-width="2.2"/>
+  <path d="M29.4 28.4 33 32" stroke="#2f6fdb" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

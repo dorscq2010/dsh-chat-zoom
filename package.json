@@ -1,0 +1,52 @@
+{
+  "name": "@local/dsh-chat-zoom",
+  "version": "1.0.0",
+  "description": "Zoom the DSH conversation transcript with keyboard shortcuts, Ctrl/Cmd + mouse wheel, and trackpad pinch.",
+  "license": "MIT",
+  "author": "dorscq2010",
+  "homepage": "https://github.com/dorscq2010/dsh-chat-zoom#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dorscq2010/dsh-chat-zoom.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dorscq2010/dsh-chat-zoom/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "zoom",
+    "accessibility",
+    "chat"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-shortcuts"
+      ]
+    }
+  }
+}

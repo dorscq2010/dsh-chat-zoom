@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Chat Zoom",
+    "description": "Zoom the conversation transcript without touching font sizes in Settings. Use keyboard shortcuts (default: Ctrl/Cmd + Alt + = to zoom in, - to zoom out, 0 to reset; editable in Settings → General → Edit shortcuts), Ctrl/Cmd + mouse wheel, or trackpad pinch. The zoom level is remembered; the sidebar, composer and dialogs are not zoomed."
+  }
+}
