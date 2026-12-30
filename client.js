@@ -390,7 +390,13 @@ window.__ModuleLoader__.load({
         style = doc.createElement('style')
         style.id = STYLE_ID
         style.textContent = `
-${COLUMN_SELECTOR} { zoom: var(${CSS_VAR}, 1); }
+${COLUMN_SELECTOR} {
+  zoom: var(${CSS_VAR}, 1);
+  /* Keep the physical column width stable while zoomed: the theme's
+     max-width is otherwise scaled by zoom too, letting the column grow
+     into the right-hand panel area. */
+  max-width: calc(var(--dsh-chat-content-width, 100%) / var(${CSS_VAR}, 1)) !important;
+}
 #${HUD_ID} {
   position: fixed;
   right: 18px;

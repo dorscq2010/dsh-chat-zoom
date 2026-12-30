@@ -56,7 +56,7 @@ A [DeepSeek Harness](https://github.com/topics/dsh-plugin) (DSH) plugin that zoo
 ### 实现说明
 
 - 客户端插件（`dsh.client.platform = "web"`，桌面端内置 Web 运行时同样生效），宿主端 `index.js` 为空实现。
-- 通过 CSS `zoom` 作用于 `[data-chat-flow]:not([data-step-process-content])`（即对话主列；带 `data-step-process-content` 的是步骤过程折叠内容，不能一起缩放），缩放值来自根元素上的 CSS 变量 `--dsh-chat-zoom`。
+- 通过 CSS `zoom` 作用于 `[data-chat-flow]:not([data-step-process-content])`（即对话主列；带 `data-step-process-content` 的是步骤过程折叠内容，不能一起缩放），缩放值来自根元素上的 CSS 变量 `--dsh-chat-zoom`。同时把主列的 `max-width` 除以同一缩放比例，使列宽和居中位置在缩放时保持不变，不会向右侧面板方向扩张。
 - 仅在鼠标位于主对话区域（或缩放胶囊上）且按住 `Ctrl/Cmd` 时拦截 `wheel` 事件；缩放值用 `requestAnimationFrame` 逐帧逼近目标值——滚轮/捏合跟随更紧，键盘/归零使用短缓动。键盘命令通过 `ctx.shortcuts.register` 注册，遵守快捷键服务的输入区/弹窗作用域规则。
 - 卸载/停用插件时移除样式、监听器、悬浮胶囊与 CSS 变量，不改动 DSH 设置；缩放比例和胶囊位置保存在浏览器 `localStorage` 中。
 
